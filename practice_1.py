@@ -1,0 +1,5 @@
+name = input("Please Enter Your Name: ")
+food = input("Please Enter Your Favourite Food: ")
+colour = input("Please Enter Your Favourite Colour: ")
+number = int(input("Please Enter Your Favourite Number: "))
+print(f"Hi, {name}! \nYour Favourite Colour is {colour}\nAnd You Like Eating {food}\nAnd Your Favourite Number is {number}.")
