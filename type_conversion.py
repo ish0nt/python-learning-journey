@@ -1,4 +1,4 @@
-#typeconversion & typecasting
+#Typeconversion & Typecasting
 age = input("Enter your age: ") #type is string
 
 new_age = int(age) + 1 
